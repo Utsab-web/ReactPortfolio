@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@media screen {
+}theme {
+  --font-poppins: Poppins, sans-serif;
+}
