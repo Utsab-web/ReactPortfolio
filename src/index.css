@@ -1,6 +1,14 @@
 @import "tailwindcss";
-
-@media screen {
-}theme {
+ 
+@theme {
   --font-poppins: Poppins, sans-serif;
 }
+
+.typed-cursor {
+  font-size: 2rem;
+  color: #0f9;
+  position: relative;
+  top: 0;
+  line-height: 1;
+}
+

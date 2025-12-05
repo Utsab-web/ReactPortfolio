@@ -13,7 +13,7 @@ function Navbar() {
   return (
     <nav className="fixed top-0 py-4 px-[5%] w-full bg-[#121212fa] flex items-center justify-between z-50 border-b border-[#ffffff1a]">
       <div>
-        <h1 className="text-[1.5rem] font-bold text-[#0f9]">
+        <h1 className="text-3xl font-bold text-[#0f9]">
           UTSAB'S PORTFOLIO
         </h1>
       </div>
@@ -31,7 +31,7 @@ function Navbar() {
       {/* Nav Links */}
       <ul
         className={`
-          list-none flex flex-col gap-6 text-lg
+          list-none flex flex-col gap-6 text-xl
           fixed top-[70px] ${
             open ? "right-0" : "-right-[300px]"
           } w-[300px] h-[calc(100vh-70px)]
